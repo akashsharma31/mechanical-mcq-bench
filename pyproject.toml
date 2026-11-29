@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcq-bench"
+version = "0.1.0"
+description = "A bank of original mechanical-engineering multiple-choice questions, with item-writing lint, scoring and classical item analysis."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Akash Sharma" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+mcq-bench = "mcq_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
